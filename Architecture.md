@@ -1,11 +1,30 @@
 # Hardware/ Vehicle Overview
-The hardware concept of the robot that will patrol the campus is as follows.
-* We plan to attach various sensors on the robot platform. Platform supports 4-wheel steering, allowing free movement even in narrow spaces.
-* Multiple cameras for dynamic object detection
-* 3D Lidar sensor for object distance detection
-* GPS and server for location determination
-* 4G/5G modems for communication
-* Embedded PC equipped with a neural processing unit (NPU) for stable deep learning calculations.
+
+The hardware concept for the campus-roaming robot includes the integration of various sensors and components for effective navigation and data collection.
+
+## Sensors and Components
+
+1. **Multiple Cameras:**
+   - Used for dynamic object detection.
+
+2. **3D Lidar Sensor:**
+   - Enables object distance detection.
+
+3. **GPS and Server:**
+   - Facilitates accurate location determination.
+
+4. **4G/5G Modems:**
+   - Utilized for communication purposes.
+
+5. **Embedded PC with Neural Processing Unit (NPU):**
+   - Ensures stable deep learning calculations.
+
+6. **4-Wheel Steering:**
+   - Allows for free movement, especially in narrow spaces.
+
+
+This hardware configuration ensures the robot's capability to navigate the campus effectively, perform dynamic object detection, and conduct stable deep learning calculations for various applications.
+
 ![Boda_3](https://github.com/Woojin-Crive/Boda/assets/20448909/edbfc9bc-673e-4459-929c-6b6c7bc57add)
 ![IMG_4429](https://github.com/Woojin-Crive/Boda/assets/20448909/97a536f0-2e7f-45b6-be15-5577da831081)
 ![IMG_4409](https://github.com/Woojin-Crive/Boda/assets/20448909/7760c544-2b83-4727-8e2f-850027ed1e1b)
