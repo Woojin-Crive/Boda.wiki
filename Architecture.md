@@ -1,4 +1,4 @@
-# Hardware/ Vehicle Overview
+# Hardware/Vehicle Overview
 
 The hardware concept for the campus-roaming robot includes the integration of various sensors and components for effective navigation and data collection.
 
@@ -22,9 +22,6 @@ The hardware concept for the campus-roaming robot includes the integration of va
 6. **4-Wheel Steering:**
    - Allows for free movement, especially in narrow spaces.
 
-
-This hardware configuration ensures the robot's capability to navigate the campus effectively, perform dynamic object detection, and conduct stable deep learning calculations for various applications.
-
 ![Boda_3](https://github.com/Woojin-Crive/Boda/assets/20448909/edbfc9bc-673e-4459-929c-6b6c7bc57add)
 ![IMG_4429](https://github.com/Woojin-Crive/Boda/assets/20448909/97a536f0-2e7f-45b6-be15-5577da831081)
 ![IMG_4409](https://github.com/Woojin-Crive/Boda/assets/20448909/7760c544-2b83-4727-8e2f-850027ed1e1b)
@@ -33,7 +30,7 @@ This hardware configuration ensures the robot's capability to navigate the campu
 
 The architecture is uniform for both the server (cloud) and robots, with distinct optimizations based on their roles.
 
-### Server Configuration
+## Server Configuration
 
 - **Operating System:**
   - Ubuntu Server OS for fast calculations and high performance.
@@ -47,7 +44,7 @@ The architecture is uniform for both the server (cloud) and robots, with distinc
 - **Remote Updates and Control:**
   - OTA (Over The Air) updates for remote robot updates and centralized control.
 
-### Robot Configuration
+## Robot Configuration
 
 - **Real-Time Processing:**
   - RT (RealTime) kernel prioritized for real-time requirements.
@@ -65,7 +62,7 @@ The architecture is uniform for both the server (cloud) and robots, with distinc
 - **Discovery Server Redundancy:**
   - Multiple Discovery Servers configured to prevent communication failures during network changes.
 
-### Software Development Stack
+## Software Development Stack
 
 - **ROS2 Node Creation:**
   - Developed using Python and C++.
