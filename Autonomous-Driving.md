@@ -11,9 +11,11 @@
 
 ## Sensor Fusion
 
-# Object Detection
+## Object Detection
 - Camera: YOLOv8
 - Lidar: Pointpillars, Clustering
+
+***
 
 # Localization
 <img width="588" alt="KakaoTalk_Photo_2023-12-17-23-04-43" src="https://github.com/Woojin-Crive/Boda/assets/50224251/73f5f13e-435a-4c58-bf05-c2ecb2404fd3">
@@ -31,6 +33,8 @@
 ## Extended Kalman Filter
 - Update Rate: 20Hz
 
+***
+
 # Planning
 <img width="898" alt="KakaoTalk_Photo_2023-12-17-23-05-22" src="https://github.com/Woojin-Crive/Boda/assets/50224251/f367f195-e537-4555-bba7-f55e9b6ab1e9">
 
@@ -42,6 +46,8 @@
 ## Local
 - State Lattice Planner
 - Model Predictive Trajectory Based
+
+***
 
 # Control
 <img width="826" alt="KakaoTalk_Photo_2023-12-17-23-06-03" src="https://github.com/Woojin-Crive/Boda/assets/50224251/9493a3ae-93d8-49bf-8d57-9c1e3a0ffee3">
