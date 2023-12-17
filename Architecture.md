@@ -1,7 +1,7 @@
 # Hardware/Vehicle Overview
 
 The hardware concept for the campus-roaming robot includes the integration of various sensors and components for effective navigation and data collection.
-
+![Boda_3](https://github.com/Woojin-Crive/Boda/assets/20448909/edbfc9bc-673e-4459-929c-6b6c7bc57add)
 ## Sensors and Components
 
 1. **Multiple Cameras:**
@@ -22,14 +22,14 @@ The hardware concept for the campus-roaming robot includes the integration of va
 6. **4-Wheel Steering:**
    - Allows for free movement, especially in narrow spaces.
 
-![Boda_3](https://github.com/Woojin-Crive/Boda/assets/20448909/edbfc9bc-673e-4459-929c-6b6c7bc57add)
+
 ![IMG_4429](https://github.com/Woojin-Crive/Boda/assets/20448909/97a536f0-2e7f-45b6-be15-5577da831081)
 ![IMG_4409](https://github.com/Woojin-Crive/Boda/assets/20448909/7760c544-2b83-4727-8e2f-850027ed1e1b)
 
 # Software Overview
 
 The architecture is uniform for both the server (cloud) and robots, with distinct optimizations based on their roles.
-
+![Boda_2](https://github.com/Woojin-Crive/Boda/assets/20448909/9c47dbb1-014b-4c12-afa8-3cee771a4201)
 ## Server Configuration
 
 - **Operating System:**
@@ -70,12 +70,12 @@ The architecture is uniform for both the server (cloud) and robots, with distinc
 - **Deep Learning Optimization:**
   - Pytorch and TensorRT used for optimized deep learning calculations on embedded PCs and servers.
 
-![Boda_2](https://github.com/Woojin-Crive/Boda/assets/20448909/9c47dbb1-014b-4c12-afa8-3cee771a4201)
+
 
 # Network Overview
 
 The system relies on DDS (Data Distribution Service) and RTPS (Real Time Publish Subscribe) for stable communication between robots and a central server.
-
+![Boda_1](https://github.com/Woojin-Crive/Boda/assets/20448909/58dd793a-fd25-43a1-a289-af55678663c4)
 ## Data Flow
 
 1. **Robot Communication:**
@@ -112,4 +112,4 @@ The system relies on DDS (Data Distribution Service) and RTPS (Real Time Publish
 
 This architecture ensures efficient real-time communication, data transmission, and visualization for effective robot monitoring and control.
 
-![Boda_1](https://github.com/Woojin-Crive/Boda/assets/20448909/58dd793a-fd25-43a1-a289-af55678663c4)
+
